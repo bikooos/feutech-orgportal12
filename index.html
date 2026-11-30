@@ -1,0 +1,259 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEU Tech OrgPortal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#top" aria-label="OrgPortal home">
+            <span class="brand-mark">FT</span>
+            <span>
+                <strong>OrgPortal</strong>
+                <small>FEU Tech</small>
+            </span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="#organizations">Organizations</a>
+            <a href="#developers">Developers</a>
+            <button class="nav-button" type="button" data-action="developers">About Us</button>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <p class="eyebrow">FEU Tech Student Organizations</p>
+            <h1>Welcome, <span>iTamaraws!</span></h1>
+            <p class="hero-copy">Find your interest, choose an organization, and open its registration page.</p>
+        </section>
+
+        <section class="portal" id="organizations">
+            <aside class="instructions">
+                <p class="section-number">01</p>
+                <h2>Register here</h2>
+                <p>Choose an organization code or use the cards below.</p>
+                <div class="code-help">
+                    <span>Enter <strong>0</strong></span>
+                    <small>Know about us</small>
+                </div>
+                <div class="code-help">
+                    <span>Enter <strong>X</strong></span>
+                    <small>Exit portal</small>
+                </div>
+            </aside>
+
+            <div class="organization-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">Organization Directory</p>
+                        <h2>Choose your organization</h2>
+                    </div>
+                    <label class="code-entry" for="choice">
+                        <span>Code</span>
+                        <input id="choice" maxlength="1" autocomplete="off" aria-label="Organization code">
+                        <button type="button" id="submitChoice">Go</button>
+                    </label>
+                </div>
+
+                <div class="organization-group">
+                    <h3>Special Interest Clubs</h3>
+                    <div class="organization-grid">
+                        <button class="organization-card" type="button" data-code="A" data-name="Artist Connection" data-link="https://bit.ly/ACReqForm2627">
+                            <span class="org-code">A</span><span><strong>Artist Connection</strong><small>Open registration</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="B" data-name="Recreation and Athletics Club" data-link="https://tinyurl.com/RACMembership2026">
+                            <span class="org-code">B</span><span><strong>Recreation and Athletics Club</strong><small>Open registration</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="C" data-name="The Innovator" data-link="https://tinyurl.com/INNOV2627-MEMBERSHIP-REG">
+                            <span class="org-code">C</span><span><strong>The Innovator</strong><small>Open registration</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="D" data-name="FIT iTamaraws Club" data-link="">
+                            <span class="org-code">D</span><span><strong>FIT iTamaraws Club</strong><small>Registration may be closed</small></span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="organization-group">
+                    <h3>Academic Organizations</h3>
+                    <div class="organization-grid academic-grid">
+                        <button class="organization-card" type="button" data-code="1" data-name="AITS (for IT)" data-link="https://tinyurl.com/AITSMembership2026">
+                            <span class="org-code">1</span><span><strong>AITS</strong><small>IT</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="2" data-name="ACES (for CE)" data-link="https://tinyurl.com/ACES2627-MEMBERSHIP">
+                            <span class="org-code">2</span><span><strong>ACES</strong><small>CE</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="3" data-name="MEChS (for ME)" data-link="">
+                            <span class="org-code">3</span><span><strong>MEChS</strong><small>ME</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="4" data-name="CpEO (for CpE)" data-link="">
+                            <span class="org-code">4</span><span><strong>CpEO</strong><small>CpE</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="5" data-name="ECESS (for ECE)" data-link="https://forms.gle/WZNvYghULjayhqHQA">
+                            <span class="org-code">5</span><span><strong>ECESS</strong><small>ECE</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="6" data-name="EESA (for EE)" data-link="https://tinyurl.com/EESA2627MEMREG">
+                            <span class="org-code">6</span><span><strong>EESA</strong><small>EE</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="7" data-name="ACM" data-link="https://tinyurl.com/ACM-Synapse-MemberRegisForm">
+                            <span class="org-code">7</span><span><strong>ACM</strong><small>Computing</small></span>
+                        </button>
+                        <button class="organization-card" type="button" data-code="8" data-name="JPCS" data-link="https://tinyurl.com/JPCS2627">
+                            <span class="org-code">8</span><span><strong>JPCS</strong><small>IT Students</small></span>
+                        </button>
+                    </div>
+                </div>
+                <p id="status" class="status" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="developers" id="developers">
+            <div class="developer-heading">
+                <div>
+                    <p class="eyebrow">The Team</p>
+                    <h2>Meet the developers</h2>
+                </div>
+                <p>Click a profile image to upload a photo.</p>
+            </div>
+            <div class="developer-grid">
+                <article class="profile-card">
+                    <label class="profile-photo" style="background-image: url('./aryan-david-erro.jpg')" aria-label="Aryan David Erro photo">
+                        <span style="display: none;">Upload photo</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+                    <h3>Aryan David F. Erro</h3>
+                    <p class="role">Leader</p>
+                    <p class="description">Front-end Developer of the group.</p>
+                    <a class="instagram-link" href="https://www.instagram.com/bikoooooo_0/" aria-label="Aryan Instagram">Instagram</a>
+                </article>
+                <article class="profile-card">
+                    <label class="profile-photo" aria-label="Upload Darius Aaron Ambatali photo">
+                        <span>Upload photo</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+                    <h3>Darius Aaron Q. Ambatali</h3>
+                    <p class="role">Developer</p>
+                    <p class="description">Back-end Developer of the group</p>
+                    <a class="instagram-link" href="https://www.instagram.com/i1ovest4rgazers999/" aria-label="Darius Instagram">Instagram</a>
+                </article>
+                <article class="profile-card">
+                    <label class="profile-photo" style="background-image: url('./sam-leo-hermano.jpg')" aria-label="Sam Leo Hermano photo">
+                        <span style="display: none;">Upload photo</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+                    <h3>Sam Leo L. Hermano</h3>
+                    <p class="role">Developer</p>
+                    <p class="description">Supporting Developer and UI/UX Designer.</p>
+                    <a class="instagram-link" href="https://www.instagram.com/sam.liyoh/" aria-label="Sam Instagram">Instagram</a>
+                </article>
+                <article class="profile-card">
+                    <label class="profile-photo" style="background-image: url('./sean-andrei-pineda.jpg')" aria-label="Sean Andrei Pineda photo">
+                        <span style="display: none;">Upload photo</span>
+                        <input type="file" accept="image/*" hidden>
+                    </label>
+                    <h3>Sean Andrei P. Pineda</h3>
+                    <p class="role">Developer</p>
+                    <p class="description">Supporting Developer and the one behind our paper.</p>
+                    <a class="instagram-link" href="https://www.instagram.com/_pndsndr/" aria-label="Sean Instagram">Instagram</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="aboutDialog">
+        <button class="dialog-close" type="button" aria-label="Close">&times;</button>
+        <p class="eyebrow">FEU Tech OrgPortal c.2026</p>
+        <h2>Your developers</h2>
+        <p>Four 1st year Bachelor of Science in Information Technology students specializing in Cybersecurity.</p>
+        <ul>
+            <li>Aryan David F. Erro - Leader</li>
+            <li>Darius Aaron Q. Ambatali</li>
+            <li>Sam Leo L. Hermano</li>
+            <li>Sean Andrei P. Pineda</li>
+        </ul>
+        <p>Our idea is to create a platform that connects students with their interests and goals easily, without the hassle of searching through multiple pages.</p>
+        <p>We thank our professors, Mr. Cadaoas and Mr. Palma, for helping us build this project.</p>
+    </dialog>
+
+    <script>
+        const choiceInput = document.getElementById("choice");
+        const status = document.getElementById("status");
+        const dialog = document.getElementById("aboutDialog");
+
+        function chooseOrganization(card) {
+            const name = card.dataset.name;
+            const link = card.dataset.link;
+
+            if (!link) {
+                status.textContent = "Sorry, registration for " + name + " might've been closed.";
+                status.className = "status warning";
+                return;
+            }
+
+            status.textContent = "Opening the registration page for " + name + "...";
+            status.className = "status success";
+            window.open(link, "_blank", "noopener,noreferrer");
+        }
+
+        document.querySelectorAll(".organization-card").forEach((card) => {
+            card.addEventListener("click", () => chooseOrganization(card));
+        });
+
+        function submitCode() {
+            const code = choiceInput.value.trim().toUpperCase();
+            if (!code) return;
+
+            if (code === "0") {
+                dialog.showModal();
+                return;
+            }
+
+            if (code === "X") {
+                status.textContent = "Thank you for visiting!";
+                status.className = "status";
+                choiceInput.value = "";
+                return;
+            }
+
+            const card = [...document.querySelectorAll(".organization-card")]
+                .find((item) => item.dataset.code === code);
+
+            if (!card) {
+                status.textContent = "Please choose a listed code.";
+                status.className = "status warning";
+                return;
+            }
+
+            chooseOrganization(card);
+        }
+
+        document.getElementById("submitChoice").addEventListener("click", submitCode);
+        choiceInput.addEventListener("input", () => {
+            choiceInput.value = choiceInput.value.toUpperCase();
+        });
+        choiceInput.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") submitCode();
+        });
+
+        document.querySelectorAll("[data-action='developers']").forEach((button) => {
+            button.addEventListener("click", () => dialog.showModal());
+        });
+        document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
+
+        document.querySelectorAll(".profile-photo input").forEach((input) => {
+            input.addEventListener("change", (event) => {
+                const file = event.target.files[0];
+                if (!file) return;
+                const label = event.target.closest(".profile-photo");
+                const reader = new FileReader();
+                reader.onload = () => {
+                    label.style.backgroundImage = "url('" + reader.result + "')";
+                    label.querySelector("span").style.display = "none";
+                };
+                reader.readAsDataURL(file);
+            });
+        });
+    </script>
+</body>
+</html>
